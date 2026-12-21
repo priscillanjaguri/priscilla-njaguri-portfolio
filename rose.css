@@ -1,0 +1,50 @@
+:root {
+  --ink:#38182d; --muted:#715064; --deep:#8d164c; --purple:#b42263;
+  --line:#f3d7e3; --lilac:#ffd2e6; --pale:#fff0f7;
+  --shadow:0 12px 35px #a41a520a;
+}
+body {background:linear-gradient(#fff3f8,#fffbfd 1100px,#fff2f7)}
+::selection {background:#ffbbd9;color:#4b1331}
+.brand {display:flex;align-items:center;font-size:21px}
+.pixel {width:1.2em;margin-right:9px}
+.brand i,.quick small,.status {font:600 12px/1.4 monospace;letter-spacing:-.03em}
+.brand i {margin-left:7px}
+.nav {border-color:var(--line)}
+.hero {padding-top:12px}
+.hero-copy {
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;
+  background:radial-gradient(#db699836 .9px,transparent 1px) 0 0/17px 17px,
+    linear-gradient(125deg,#fffafd 35%,#ffe1ed);
+}
+.hero-copy:after {display:none}
+.neural {position:absolute;right:5%;top:8%;width:25%;transform:rotate(-10deg)}
+.available {color:#8d164c;background:#fff8fc;border:1px solid #f6c6da}
+.available b {background:#ff488e;box-shadow:0 0 0 4px #ffe3ee}
+.hero h1 {font-size:clamp(55px,6vw,86px);margin:25px 0 34px}
+.hero h1 span {font:italic 1.27em/.97 Georgia,'Times New Roman',serif;letter-spacing:-.065em;position:relative;color:#c11a61}
+.hero h1 svg {position:absolute;width:102%;left:0;bottom:-3%}
+.hero-copy p {color:#604153;max-width:445px}
+.button {background:#ae1657;box-shadow:0 5px 0 #ffc4df}
+.button:hover,.nav-cta:hover {background:#681036}
+.portrait-tile img {filter:none;position:absolute;inset:0;max-height:none}
+.portrait-wash {background:linear-gradient(transparent 55%,#360821c9)}
+.sticker {display:flex;align-items:center;background:#ffe0ef;border:4px solid white;border-radius:100px;padding:8px 14px;font:bold 17px monospace;position:absolute;right:6%;bottom:11%;transform:rotate(-9deg);box-shadow:0 4px 14px #39102a33}
+.stars {position:absolute;top:7%;left:6%;width:16%}
+.quick:nth-child(odd),.skill:nth-child(odd),.contact-box,.growth {background:#ffe6f0}
+.quick:nth-child(even),.skill:nth-child(even) {background:#f3eaff}
+.quick small {font-size:11px}
+.project-icon,.status {background:#ffecf5;color:#962455}
+.project-card:hover {border-color:#e991b9;box-shadow:0 10px 30px #95255615}
+.win-card {background:linear-gradient(135deg,#521137,#9a2058)}
+.win-card .eyebrow,.win-card p {color:#ffe4f0}
+.growth .eyebrow {color:var(--deep)}
+@media(max-width:760px){
+  .hero h1 {font-size:clamp(43px,13vw,59px)}
+  .hero-actions {flex-wrap:wrap;gap:15px}
+  .neural {width:22%;top:14%}
+  .portrait-tile {min-height:340px}
+  .sticker {font-size:12px;right:5%;bottom:24%}
+  .brand i {font-size:10px}
+}
+@media(max-width:1100px){.sticker{top:7%;bottom:auto;font-size:13px;padding:6px 10px}}
+@media(max-width:380px){.brand i{display:none}.hero-actions{gap:10px}.hero-actions a{font-size:12px}}
