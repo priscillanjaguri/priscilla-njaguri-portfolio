@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: priscilla-njaguri
+    runtime: static
+    buildCommand: sh build.sh
+    staticPublishPath: ./dist
